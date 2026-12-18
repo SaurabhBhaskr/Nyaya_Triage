@@ -1,0 +1,17 @@
+{
+  "classifier_synthetic_split": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "classifier_handwritten": {
+    "n": 36,
+    "accuracy": 0.8333333333333334,
+    "macro_f1": 0.8166666666666668
+  },
+  "survival": {
+    "c_index_test": 0.7382212556740979,
+    "weibull_shape": 1.3509569364337624,
+    "converged": true,
+    "pct_cases_still_pending_censored": 0.3055555555555556
+  }
+}

@@ -1,0 +1,13 @@
+case_type,km_median,model_pooled_median
+consumer,15.93,16.0
+cheque_bounce,25.12,26.0
+tenant_landlord,34.6,37.5
+property_dispute,65.89,61.5
+domestic_violence,26.87,29.0
+fir_police,8.55,8.0
+family_divorce,32.91,33.5
+labour_wages,19.87,21.5
+cyber_fraud,14.3,14.5
+rti,3.38,3.0
+motor_accident,36.18,38.0
+theft_cheating,23.2,24.0
